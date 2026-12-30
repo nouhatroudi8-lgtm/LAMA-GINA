@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réserver | LAMA’GINA</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script></head><body>
+<header id="entete"></header><noscript><p><a href="index.html">Accueil</a> (activez JavaScript pour le menu)</p></noscript>
+<main><section class="wrap">
+  <h1 data-i18n="reservation.title">Demander une réservation</h1>
+  <p data-i18n="ui.lead">Prototype : votre demande n’est ni envoyée ni enregistrée, et aucun paiement n’est demandé.</p>
+  <div class="resa"><div>
+    <form id="reservation">
+      <fieldset>
+        <legend data-i18n="reservation.fsOuting">Votre sortie</legend>
+        <label><span data-i18n="reservation.dateLabel">Date du circuit (dates de démonstration)</span>
+          <select name="date" required>
+            <option value="" data-i18n="reservation.datePlaceholder">Choisir une date</option>
+            </select>
+        </label>
+        <label><span data-i18n="reservation.formuleLabel">Formule</span>
+          <select name="formule" required>
+            <option value="Journée complète" data-i18n="reservation.f1">Journée complète</option>
+            <option value="Demi-journée (programme à confirmer)" data-i18n="reservation.f2">Demi-journée (programme à confirmer)</option>
+            <option value="Groupe ou école (sur devis)" data-i18n="reservation.f3">Groupe ou école (sur devis)</option>
+          </select>
+        </label>
+        <p id="jauge" role="status"></p>
+        <p><em data-i18n="reservation.priceNote">Tarifs repères, à confirmer au pilote : environ 35 DT la demi-journée et 65 DT la journée, par personne.</em></p>
+        <label><span data-i18n="reservation.paxLabel">Nombre de participants (limite de démonstration : 20)</span><input type="number" name="participants" min="1" max="20" value="2" required></label>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="reservation.fsCoords">Vos coordonnées</legend>
+        <label><span data-i18n="reservation.name">Nom et prénom</span><input name="nom" autocomplete="name" required pattern=".*\S.*"></label>
+        <label><span data-i18n="reservation.email">Adresse e-mail</span><input type="email" name="email" autocomplete="email" required></label>
+        <label><span data-i18n="reservation.tel">Téléphone</span><input type="tel" name="tel" autocomplete="tel" required pattern="[0-9+ ]{8,}" title="Au moins 8 chiffres"></label>
+        <label><span data-i18n="reservation.message">Message (facultatif)</span><textarea name="message" rows="3"></textarea></label>
+      </fieldset>
+      <h2 data-i18n="ui.chT">Charte de respect des lieux</h2><p data-i18n="ui.ch">Je demande avant de photographier, je reste discret à Sidi Ali El Hattab, je remporte mes déchets et j’approche les animaux avec l’encadrant.</p><label class="case"><input type="checkbox" name="charte" required> <span data-i18n="ui.ok">J’accepte la charte</span></label>
+      <button class="btn" type="submit" data-i18n="reservation.submit">Confirmer ma demande</button>
+    </form>
+    <div id="confirmation" role="status" tabindex="-1" hidden></div>
+  </div>
+  <aside>
+    <h2 data-i18n="reservation.recapTitle">Récapitulatif</h2>
+    <dl id="recap"></dl>
+    <p><em data-i18n="reservation.recapNote">Horaires et collaborations à confirmer.</em></p>
+  </aside></div>
+</section></main>
+<footer id="pied"></footer>
+<script src="js/i18n.js"></script>
+<script src="js/i18n-extra.js"></script>
+<script src="js/produits.js"></script>
+<script src="js/main.js"></script>
+<script src="js/panier.js"></script>
+<script src="js/reservation.js"></script></body></html>

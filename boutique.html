@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique du terroir | LAMA’GINA</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script></head><body>
+<header id="entete"></header><noscript><p><a href="index.html">Accueil</a> (activez JavaScript pour le menu)</p></noscript>
+<main><div class="bandeau"><h1 data-i18n="boutique.title">Boutique du terroir</h1>
+<nav aria-label="breadcrumb"><a href="index.html" data-i18n="ui.ft_home">Accueil</a> <span>/</span> <span aria-current="page" data-i18n="ui.sh_crumb">Boutique</span></nav></div>
+<section class="wrap">
+  <p data-i18n="boutique.lead">Produits locaux de Mornaguia et partenaires : commande / précommande via LAMA’GINA (détails et tarifs à confirmer).</p>
+  <p data-i18n="ui.zero">Précommande zéro gaspillage : on prépare seulement ce qui est demandé.</p>
+  <div class="outils"><input type="search" id="cherche" data-i18n-placeholder="ui.sh_find" placeholder="Chercher un produit" aria-label="Chercher un produit"><div class="actions" id="cats"><button type="button" class="btn second" data-cat="all" aria-pressed="true" data-i18n="ui.all">Tout</button><button type="button" class="btn second" data-cat="cheese" aria-pressed="false" data-i18n="ui.sh_cheese">Fromage frais</button><button type="button" class="btn second" data-cat="oil" aria-pressed="false" data-i18n="ui.sh_oil">Huile d’olive</button><button type="button" class="btn second" data-cat="wood" aria-pressed="false" data-i18n="ui.sh_wood">Totems &amp; bois</button></div><a href="#precommande" data-i18n="boutique.cartTitle">Mon panier</a></div>
+  <h2 id="titre-catalogue">Tous les produits</h2>
+  <div class="barre-tri">
+    <div class="vues" role="group" data-i18n-aria="shop.view" aria-label="Affichage">
+      <button type="button" data-vue="grid" aria-pressed="true" data-i18n-aria="shop.grid" aria-label="Grille"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></button>
+      <button type="button" data-vue="list" aria-pressed="false" data-i18n-aria="shop.list" aria-label="Liste"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+    </div>
+    <p id="compteur" role="status"></p>
+    <div class="suivis"><button type="button" class="lien" data-liste="wish"><span data-i18n="shop.wishT">Liste d’envies</span> (<span id="n-envies">0</span>)</button><button type="button" class="lien" data-liste="compare"><span data-i18n="shop.compareT">Comparateur</span> (<span id="n-comparer">0</span>)</button></div>
+    <label class="tri"><span data-i18n="shop.sort">Trier par</span><select id="tri"><option value="rel" data-i18n="shop.s_rel">Pertinence</option><option value="az" data-i18n="shop.s_az">Nom A–Z</option><option value="za" data-i18n="shop.s_za">Nom Z–A</option><option value="up" data-i18n="shop.s_up">Prix croissant</option><option value="down" data-i18n="shop.s_down">Prix décroissant</option></select></label>
+  </div>
+  <p id="retour-rapide" class="erreur" role="status"></p>
+  <p id="vide" role="status" data-i18n="ui.sh_none" hidden></p>
+  <div class="catalogue vue-grid" id="produits"></div>
+  <p class="note" data-i18n="shop.pilot">Tarifs repères à confirmer au pilote.</p>
+
+  <h2 style="margin-top:3rem" data-i18n="boutique.seasonTitle">Saisonnalité</h2>
+  <p data-i18n="boutique.seasonDesc">Les produits suivent le rythme des récoltes et la disponibilité des partenaires locaux.</p>
+</section>
+
+<section class="path" id="precommande"><div class="wrap">
+  <h2 data-i18n="boutique.cartTitle">Mon panier</h2>
+  <p id="etat" role="status" data-i18n="boutique.empty">Votre panier est vide.</p>
+  <div id="liste" class="lignes"></div>
+  <dl id="panier-resume" class="totaux" hidden></dl>
+  <div class="actions"><a class="btn" href="reservation.html" data-i18n="ui.with">Précommander avec ma sortie</a><a class="btn second" id="panier-wa" target="_blank" rel="noopener" data-i18n="ui.cartWa" hidden>Récapitulatif WhatsApp du panier</a></div>
+  <form id="commande">
+    <label><span data-i18n="boutique.name">Nom et prénom</span><input name="nom" autocomplete="name" required pattern=".*\S.*"></label>
+    <label><span data-i18n="boutique.email">Adresse e-mail</span><input type="email" name="email" autocomplete="email" required></label>
+    <label><span data-i18n="boutique.tel">Téléphone</span><input type="tel" name="tel" autocomplete="tel" required pattern="[0-9+ ]{8,}" title="Au moins 8 chiffres"></label>
+    <button class="btn" type="submit" data-i18n="boutique.submit">Valider la demande</button>
+  </form>
+  <div id="merci" role="status" tabindex="-1" hidden></div>
+</div></section>
+
+<section class="wrap partenaire" aria-labelledby="titre-bois">
+  <!-- Photo de l’artisan : déposer assets/artisanat-bois.jpg (l’illustration reste en secours) -->
+  <div class="partenaire-photo" role="img" data-i18n-aria="shop.woodAlt" aria-label="Artisanat du bois"></div>
+  <div>
+    <p class="surtitre" data-i18n="shop.woodSur">Partenaire local</p>
+    <h2 id="titre-bois" data-i18n="boutique.p5">Artisanat du bois (Noureddine – Denden)</h2>
+    <p data-i18n="boutique.p5Desc">Créations en bois façonnées par Noureddine, artisan ébéniste de la Denden. Vente via LAMA’GINA pour soutenir sa diffusion.</p>
+    <p class="mention" data-i18n="shop.woodNote">Pièces et tarifs à confirmer avec l’artisan.</p>
+    <a class="btn contour" href="contact.html" data-i18n="shop.woodCta">Nous contacter</a>
+  </div>
+</section></main>
+<footer id="pied"></footer>
+<script src="js/i18n.js"></script>
+<script src="js/i18n-extra.js"></script>
+<script src="js/produits.js"></script>
+<script src="js/main.js"></script>
+<script src="js/panier.js"></script>
+<script src="js/boutique.js"></script>
+<script src="js/catalogue.js"></script></body></html>

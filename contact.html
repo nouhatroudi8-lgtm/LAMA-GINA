@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | LAMA’GINA</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script></head><body>
+<header id="entete"></header><noscript><p><a href="index.html">Accueil</a> (activez JavaScript pour le menu)</p></noscript>
+<main><section class="wrap">
+  <h1 data-i18n="contact.title">Nous contacter</h1>
+  <p data-i18n="contact.note">Prototype : votre message n’est ni envoyé ni enregistré.</p>
+  <div class="resa"><div>
+    <form id="contact">
+      <label><span data-i18n="contact.name">Nom et prénom</span><input name="nom" autocomplete="name" required pattern=".*\S.*"></label>
+      <label><span data-i18n="contact.email">Adresse e-mail</span><input type="email" name="email" autocomplete="email" required></label>
+      <label><span data-i18n="contact.subject">Objet</span>
+        <select name="objet">
+          <option data-i18n="contact.obj1">Question sur le circuit</option>
+          <option data-i18n="contact.obj2">École ou groupe</option>
+          <option data-i18n="contact.obj3">Partenariat</option>
+          <option data-i18n="contact.obj4">Autre</option>
+        </select>
+      </label>
+      <label><span data-i18n="contact.message">Message</span><textarea name="message" rows="5" required></textarea></label>
+      <button class="btn" type="submit" data-i18n="contact.submit">Valider le message (simulation)</button>
+    </form>
+    <p id="recu" role="status"></p>
+  </div>
+  <aside>
+    <h2 data-i18n="contact.infoTitle">Informations pratiques</h2>
+    <dl>
+      <dt data-i18n="contact.territoryLabel">Territoire</dt><dd data-i18n="contact.territoryVal">Mornaguia, Tunisie</dd>
+      <dt data-i18n="contact.addressLabel">Adresse</dt><dd data-i18n="contact.tbd">À confirmer</dd>
+      <dt data-i18n="contact.phoneLabel">Téléphone</dt><dd data-i18n="contact.tbd">À confirmer</dd>
+      <dt data-i18n="contact.emailLabel">Adresse e-mail</dt><dd data-i18n="contact.tbd">À confirmer</dd>
+      <dt data-i18n="contact.hoursLabel">Horaires d’accueil</dt><dd data-i18n="contact.tbd">À confirmer</dd>
+      <dt data-i18n="contact.socialLabel">Réseaux sociaux</dt><dd data-i18n="contact.tbd">À confirmer</dd>
+    </dl>
+  </aside></div>
+</section></main>
+<footer id="pied"></footer>
+<script src="js/i18n.js"></script>
+<script src="js/i18n-extra.js"></script>
+<script src="js/produits.js"></script>
+<script src="js/main.js"></script>
+<script src="js/panier.js"></script>
+<script src="js/contact.js"></script></body></html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le circuit « De la Terre à la Table » | LAMA’GINA</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script></head><body>
+<header id="entete"></header><noscript><p><a href="index.html">Accueil</a> (activez JavaScript pour le menu)</p></noscript>
+<main><section class="wrap fiche circuit"><div>
+
+  <div class="edito-tete">
+    <p class="surtitre" data-i18n="c8.sur">Circuit d’une journée · Mornaguia</p>
+    <h1 data-i18n="ui.h">Depuis Tunis : journée complète à Mornaguia — De la Terre à la Table</h1>
+    <p class="demo">★ <b id="note"></b> · <span id="nb"></span> <span data-i18n="ui.fake">avis fictifs de démonstration</span></p>
+    <p class="orga" data-i18n="ui.org">Organisateur : LAMA’GINA</p>
+    <div class="actions"><button type="button" class="btn contour" id="fav" aria-pressed="false" data-i18n="ui.fav">♡ Favoris</button><button type="button" class="btn contour" id="share" data-i18n="ui.share">Partager</button></div>
+  </div>
+
+  <dl class="reperes">
+    <div><dt data-i18n="c8.duree">Durée</dt><dd data-i18n="c8.dureeV">10 h</dd><dd class="detail"><bdi>08h00 – 18h00</bdi></dd></div>
+    <div><dt data-i18n="c8.navette">Navette</dt><dd>Passage</dd><dd class="detail" data-i18n="c8.navetteD">Depuis Tunis, incluse (à confirmer)</dd></div>
+    <div><dt data-i18n="c8.langues">Langues</dt><dd><bdi dir="ltr">AR · FR · EN</bdi></dd><dd class="detail" data-i18n="c8.languesD">Guide local (à confirmer)</dd></div>
+    <div><dt data-i18n="c8.flex">Flexibilité</dt><dd data-i18n="c8.flexV">24 h</dd><dd class="detail" data-i18n="c8.flexD">Annulation ou report (à confirmer)</dd></div>
+  </dl>
+
+  <section class="bloc">
+    <h2 data-i18n="ui.pts">Points forts</h2>
+    <ol id="points">
+      <li><h3 data-i18n="ui.a1">Huilerie Ben Yedder</h3><p data-i18n="ui.p1">De l’olive à l’huile chez Ben Yedder</p></li>
+      <li><h3 data-i18n="ui.a2">Aïn Essid</h3><p data-i18n="ui.p2">Marche douce à Aïn Essid</p></li>
+      <li><h3 data-i18n="ui.a3">Ferme Hmaïem</h3><p data-i18n="ui.p3">Atelier tabouna ou couscous à Hmaïem</p></li>
+      <li><h3 data-i18n="ui.a4">Sidi Ali El Hattab</h3><p data-i18n="ui.p4">Patrimoine à Sidi Ali El Hattab</p></li>
+      <li><h3 data-i18n="ui.a7">Club Équestre Guitouni</h3><p data-i18n="ui.p5">Découverte des chevaux à Guitouni</p></li>
+    </ol>
+  </section>
+
+  <section class="bloc">
+    <h2 data-i18n="ui.desc">Description complète</h2>
+    <p class="chapo" data-i18n="ui.d1">À moins de 30 minutes du Grand Tunis, passez de l’oliveraie à la table.</p>
+    <div id="suite" class="depli"><div>
+      <p data-i18n="ui.d2">La journée relie quatre pôles principaux et trois étapes partenaires, en petit groupe, toutes les deux semaines, sans nouvelle construction. Les partenariats et horaires restent à confirmer.</p>
+      <p data-i18n="circuit.lead">Une journée, toutes les deux semaines : quatre pôles principaux et trois étapes partenaires (dont une à confirmer).</p>
+    </div></div>
+    <button type="button" class="lien" id="plus" aria-expanded="false" aria-controls="suite" data-i18n="ui.more">Voir plus</button>
+    <p class="mention" data-i18n="c8.proto">Prototype : horaires, partenariats et tarifs à confirmer.</p>
+  </section>
+
+  <section class="bloc">
+    <h2 data-i18n="circuit.progTitle">Programme de la journée</h2>
+    <svg class="carte" viewBox="0 0 800 250" role="img" data-i18n-aria="c8.carte" aria-label="Schéma des dix étapes dans l’ordre du programme"><polyline points="40,200 120,90 200,180 280,70 360,170 440,80 520,180 600,80 680,180 760,90" fill="none" stroke="#4a3426" stroke-width="3" stroke-dasharray="8 8"/><circle cx="40" cy="200" r="17" fill="#4a3426"/><text x="40" y="205" text-anchor="middle" fill="#fff">1</text><circle cx="120" cy="90" r="17" fill="#4b5a2a"/><text x="120" y="95" text-anchor="middle" fill="#fff">2</text><circle cx="200" cy="180" r="17" fill="#b5593a"/><text x="200" y="185" text-anchor="middle" fill="#fff">3</text><circle cx="280" cy="70" r="17" fill="#4b5a2a"/><text x="280" y="75" text-anchor="middle" fill="#fff">4</text><circle cx="360" cy="170" r="17" fill="#4b5a2a"/><text x="360" y="175" text-anchor="middle" fill="#fff">5</text><circle cx="440" cy="80" r="17" fill="#b5593a"/><text x="440" y="85" text-anchor="middle" fill="#fff">6</text><circle cx="520" cy="180" r="17" fill="#4b5a2a"/><text x="520" y="185" text-anchor="middle" fill="#fff">7</text><circle cx="600" cy="80" r="17" fill="#b5593a"/><text x="600" y="85" text-anchor="middle" fill="#fff">8</text><circle cx="680" cy="180" r="17" fill="#4a3426"/><text x="680" y="185" text-anchor="middle" fill="#fff">9</text><circle cx="760" cy="90" r="17" fill="#4a3426"/><text x="760" y="95" text-anchor="middle" fill="#fff">10</text></svg>
+    <p class="mention" data-i18n="circuit.legend">Schéma illustratif, sans échelle géographique. Vert : pôles. Terracotta : partenaires. Brun : transport et souvenirs.</p>
+    <p class="mention" data-i18n="circuit.progNote">Horaires prévisionnels, à confirmer après vérification des distances et de la logistique.</p>
+    <div class="actions" id="filtres"><button type="button" class="btn contour" data-f="all" aria-pressed="true" data-i18n="ui.all">Tout</button><button type="button" class="btn contour" data-f="pole" aria-pressed="false" data-i18n="ui.poles">Pôles principaux</button><button type="button" class="btn contour" data-f="part" aria-pressed="false" data-i18n="ui.parts">Partenaires</button><button type="button" class="btn contour" data-f="log" aria-pressed="false" data-i18n="ui.logi">Logistique</button></div>
+    <ul class="programme" id="programme">
+      <li id="s1" class="log"><time dir="ltr">08 h 00</time><div><h3 data-i18n="circuit.s1">1. Départ de Tunis</h3><p data-i18n="circuit.s1Desc">Accueil et transport collectif depuis le centre-ville.</p></div></li>
+      <li id="s2" class="pole"><time dir="ltr">08 h 30 – 09 h 00</time><div><h3 data-i18n="circuit.s2">2. Huilerie Ben Yedder</h3><p data-i18n="circuit.s2Desc">Pôle principal. Découverte de l’olive et de l’huile.</p></div></li>
+      <li id="s3" class="part"><time dir="ltr">09 h 10 – 09 h 40</time><div><h3 data-i18n="circuit.s3">3. Little Garden Coffee</h3><p data-i18n="circuit.s3Desc">Étape partenaire. Pause-café et présentation du programme.</p></div></li>
+      <li id="s4" class="pole"><time dir="ltr">10 h 10 – 11 h 00</time><div><h3 data-i18n="circuit.s4">4. Aïn Essid</h3><p data-i18n="circuit.s4Desc">Pôle principal. Découverte de l’eau et des paysages.</p></div></li>
+      <li id="s5" class="pole"><time dir="ltr">11 h 20 – 12 h 50</time><div><h3 data-i18n="circuit.s5">5. Hmaïem</h3><p data-i18n="circuit.s5Desc">Pôle principal. Découverte de la ferme et atelier culinaire.</p></div></li>
+      <li id="s6" class="part"><time dir="ltr">13 h 00 – 14 h 00</time><div><h3 data-i18n="circuit.s6">6. Espace Fawazir</h3><p data-i18n="circuit.s6Desc">Partenaire envisagé, à confirmer. Déjeuner rural et produits locaux.</p></div></li>
+      <li id="s7" class="pole"><time dir="ltr">14 h 15 – 15 h 45</time><div><h3 data-i18n="circuit.s7">7. Sidi Ali El Hattab</h3><p data-i18n="circuit.s7Desc">Pôle principal. Visite patrimoniale.</p></div></li>
+      <li id="s8" class="part"><time dir="ltr">15 h 50 – 17 h 30</time><div><h3 data-i18n="circuit.s8">8. Club Équestre Guitouni</h3><p data-i18n="circuit.s8Desc">Étape partenaire. Découverte et initiation équestre.</p></div></li>
+      <li id="s9" class="log"><time dir="ltr">17 h 30</time><div><h3 data-i18n="circuit.s9">9. Souvenirs totémiques</h3><p data-i18n="circuit.s9Desc">Remise ou découverte des souvenirs.</p></div></li>
+      <li id="s10" class="log"><time dir="ltr">18 h 00</time><div><h3 data-i18n="circuit.s10">10. Retour à Tunis</h3><p data-i18n="circuit.s10Desc">Retour en navette.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="bloc duo">
+    <div><h2 data-i18n="ui.inT">Inclus (journée, à confirmer)</h2><p data-i18n="ui.in">Navette, guide, visites, atelier et déjeuner.</p></div>
+    <div><h2 data-i18n="ui.outT">Non inclus</h2><p data-i18n="ui.out">Paniers, totems et achats personnels.</p></div>
+  </section>
+
+  <section class="bloc">
+    <h2 id="charte-faq" data-i18n="ui.ft_l7">Charte & FAQ</h2><p data-i18n="ui.ch"></p>
+    <details><summary data-i18n="ui.q1">Puis-je venir avec des enfants ?</summary><p data-i18n="ui.a1faq">Oui, accompagnés d’un adulte.</p></details>
+    <details><summary data-i18n="ui.q2">Que porter ?</summary><p data-i18n="ui.a2faq">Chaussures fermées, chapeau et tenue adaptée.</p></details>
+    <details><summary data-i18n="ui.q3">L’équitation est-elle garantie ?</summary><p data-i18n="ui.a3faq">Non, elle dépend de l’encadrement et de la météo.</p></details>
+  </section>
+
+  <section class="bloc">
+    <h2 data-i18n="ui.info">Informations importantes</h2>
+    <h3 data-i18n="ui.i1t">À emporter</h3><p data-i18n="ui.i1">Chaussures fermées, chapeau, eau.</p>
+    <h3 data-i18n="ui.i2t">Interdit sur place / respect des lieux</h3><p data-i18n="ui.i2">Pas de déchets abandonnés ni de photos sans accord. Retenue à Sidi Ali El Hattab. Ne pas nourrir ni approcher les animaux sans l’encadrant.</p>
+    <h3 data-i18n="ui.i3t">Bon à savoir</h3><p data-i18n="ui.i3">Programme adapté à la météo. Équitation sous réserve. Précommande zéro gaspillage.</p>
+  </section>
+
+  <section class="bloc">
+    <h2 data-i18n="ui.cal">Calendrier des sorties (12 mois)</h2><p data-i18n="ui.calN">Dates et jauge simulées, une sortie toutes les deux semaines.</p><div id="calendrier"></div>
+  </section>
+
+  <section class="bloc">
+    <h2 id="avis" data-i18n="ui.rev">Avis</h2><p class="mention" data-i18n="ui.fake">avis fictifs de démonstration</p><div id="liste-avis"></div><button type="button" class="btn contour" id="ouvrir-avis" aria-expanded="false" data-i18n="ui.add">Laisser un avis</button><form id="form-avis" hidden><label><span data-i18n="ui.fn">Prénom</span><input name="prenom" required maxlength="40"></label><label><span data-i18n="ui.fd">Formule / date</span><input name="sortie" required maxlength="60"></label><label><span data-i18n="ui.fs">Note sur 5</span><input name="note" type="number" min="1" max="5" value="5" required></label><label><span data-i18n="ui.fc">Commentaire</span><textarea name="texte" required maxlength="500"></textarea></label><p><em data-i18n="ui.mod">Simulation prototype : avis gardé sur cet appareil, modération requise en production.</em></p><button class="btn" data-i18n="ui.pub">Enregistrer</button></form>
+  </section>
+
+  <section class="bloc">
+    <h2 data-i18n="circuit.tipsTitle">Conseils pratiques</h2>
+    <p data-i18n="circuit.tipsText">Confirmer sa réservation, respecter les horaires, porter des chaussures confortables et respecter les lieux et les habitants.</p>
+    <p data-i18n="circuit.services">Services prévus, à confirmer : navette collective, jeunes guides locaux et signalétique douce.</p>
+    <a class="btn" href="reservation.html" data-i18n="circuit.cta">Demander une place</a>
+  </section>
+</div>
+<aside id="encart"><p class="prix" data-i18n="ui.price">~65 DT par personne (journée complète, à confirmer au pilote)</p><label><span data-i18n="ui.date">Date</span><select id="e-date"></select></label><label><span data-i18n="reservation.formuleLabel">Formule</span><select id="e-formule"><option value="jour" data-i18n="ui.f1">Journée ~65 DT</option><option value="demi" data-i18n="ui.f2">Demi-journée ~35 DT</option></select></label><div class="actions"><span data-i18n="ui.adult">Adulte</span><button type="button" class="btn second" id="moins" aria-label="−">−</button><b id="pax"></b><button type="button" class="btn second" id="plus-pax" aria-label="+">+</button></div><p id="e-jauge" role="status"></p><label><span data-i18n="ui.lang">Langue</span><select id="e-lang"><option value="fr">FR</option><option value="ar">AR</option><option value="en">EN</option></select></label><a class="btn voir" data-i18n="ui.see">Voir les disponibilités</a><p class="mention" data-i18n="ui.k2">Réservez maintenant, payez sur place (prototype)</p></aside>
+<div class="barre"><span dir="ltr">~65 DT</span><a class="btn voir" data-i18n="ui.see">Voir les disponibilités</a></div>
+</section></main>
+<footer id="pied"></footer>
+<script src="js/i18n.js"></script>
+<script src="js/i18n-extra.js"></script>
+<script src="js/produits.js"></script>
+<script src="js/main.js"></script>
+<script src="js/panier.js"></script>
+<script src="js/fiche.js"></script>
+<script>
+document.getElementById("filtres").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-f]"); if (!b) return;
+  document.querySelectorAll("[data-f]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  document.querySelectorAll(".programme li").forEach((li) => { li.hidden = b.dataset.f !== "all" && !li.classList.contains(b.dataset.f); });
+});
+</script></body></html>

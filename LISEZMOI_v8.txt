@@ -1,0 +1,14 @@
+LAMA'GINA v8 — ouvrir ce dossier dans VS Code, puis index.html dans le navigateur (ou via Live Server).
+
+À REMPLACER AVANT TOUTE PRÉSENTATION PUBLIQUE
+- Prix (fictifs, repères de prototype) : js/produits.js (totems aussi dans prixCarte ; livraison : LIVRAISON dans js/panier.js)
+- Numéro WhatsApp : WA_NUMERO, lien Instagram : INSTAGRAM_URL (js/i18n-extra.js)
+- Photo du bandeau d'accueil : assets/hero-mornaguia.jpg (actuellement la photo d'Aïn Essid, 1200 x 900 ;
+  préférer une photo d'au moins 1920 px de large)
+- Photo de l'artisan bois : déposer assets/artisanat-bois.jpg (une illustration s'affiche en attendant)
+- Fromage frais : prix 1 KG / 2 KG calculés proportionnellement au 0,5 KG (provisoires), description du
+  fromage au persil à confirmer, photos remplacées par des illustrations
+
+APPARENCE : js/theme.js (Clair par défaut, Sombre, Auto). Couleurs des deux modes en tête de css/style.css.
+FROMAGE FRAIS : liste fermée de poids (pas d'option « Autre »). « Autre » reste pour la contenance de l'huile.
+LANGUE : icône globe dans l'en-tête (FR / EN / AR).
