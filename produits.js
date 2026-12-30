@@ -7,7 +7,7 @@ const frais = (id, nom, prix, ids, infos = {}) => ({ id, cat: 'cheese', nom, des
 const choix = (cles, prix) => cles.map((cle, i) => ({ id: String(i), cle, prix }));
 const PRODUITS = [
   // jours = à consommer de préférence ; les deux valeurs viennent du producteur (à confirmer).
-  // Pour mettre une photo : ajoutez photo: 'assets/mon-fichier.jpg' au produit.
+  // Pour mettre une photo : ajoutez photo: 'mon-fichier.jpg' au produit.
   { id: 'ricotta', cat: 'cheese', nom: 'boutique.vRicotta', desc: 'shop.d_ricotta', type: 'format', options: [{ id: '0.5kg', label: '0.5 KG', prix: 7.9 }, { id: '1kg', label: '1 KG', prix: 14.9 }] },
   { id: 'sicilien', cat: 'cheese', nom: 'boutique.vFromage1', desc: 'shop.d_sicilien', type: 'format', options: [{ id: '0.5kg', label: '0.5 KG', prix: 12.5 }, { id: '1kg', label: '1 KG', prix: 24 }] },
   frais('persil', 'boutique.vPersil', 16.5, [0.5, 1]),
@@ -30,7 +30,7 @@ const argent = (n) => {
   return getLang() === 'en' ? `${v} TND` : `${v.replace('.', getLang() === 'fr' ? ',' : '.')} ${sh('cur')}`;
 };
 const produit = (id) => PRODUITS.find((p) => p.id === id);
-const image = (p) => p.photo || `images/prod-${p.id}.svg`;
+const image = (p) => p.photo || `prod-${p.id}.svg`;
 const prixMin = (p) => (p.options.some((o) => o.prix !== null) ? Math.min(...p.options.filter((o) => o.prix !== null).map((o) => o.prix)) : null);
 const prixCarte = (p) => {
   if (p.id === 'souvenir') return `${sh('piece', { p: argent(6) })} · ${sh('pack', { p: argent(32) })}`;
